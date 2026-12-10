@@ -3507,13 +3507,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"denque@npm:^2.1.0":
-  version: 2.1.0
-  resolution: "denque@npm:2.1.0"
-  checksum: 10c0/f9ef81aa0af9c6c614a727cb3bd13c5d7db2af1abf9e6352045b86e85873e629690f6222f4edd49d10e4ccf8f078bbeec0794fafaf61b659c0589d0c511ec363
-  languageName: node
-  linkType: hard
-
 "dependabot-demo@workspace:.":
   version: 0.0.0-use.local
   resolution: "dependabot-demo@workspace:."
@@ -4558,7 +4551,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"iconv-lite@npm:^0.7.2":
+"iconv-lite@npm:^0.7.3":
   version: 0.7.3
   resolution: "iconv-lite@npm:0.7.3"
   dependencies:
@@ -5263,17 +5256,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lru.min@npm:^1.1.0, lru.min@npm:^1.1.4":
+"lru.min@npm:^1.1.5":
   version: 1.1.5
   resolution: "lru.min@npm:1.1.5"
   checksum: 10c0/28580d8d03728ad4dc0fce4a8f56c3a5b8e25fbf51b0c4c64ca0cf7da5a2032b6d7c5ae206b42fbb271a85bc1686b22c9d1a1a675c54b68e797a396f72af9ae4
   languageName: node
   linkType: hard
 
-"luxon@npm:3.2.0":
-  version: 3.2.0
-  resolution: "luxon@npm:3.2.0"
-  checksum: 10c0/d345d49d175bf3d96f0562a927798221ce7d6d5e5af1497ee23f8a5462eb4c94e3b1e8f5ea3d213b6d26be4c24b393d5a308be675842fcd383146d990940fa0e
+"luxon@npm:3.7.2":
+  version: 3.7.2
+  resolution: "luxon@npm:3.7.2"
+  checksum: 10c0/ed8f0f637826c08c343a29dd478b00628be93bba6f068417b1d8896b61cb61c6deacbe1df1e057dbd9298334044afa150f9aaabbeb3181418ac8520acfdc2ae2
   languageName: node
   linkType: hard
 
@@ -5381,30 +5374,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mysql2@npm:3.23.1":
-  version: 3.23.1
-  resolution: "mysql2@npm:3.23.1"
+"mysql2@npm:3.26.1":
+  version: 3.26.1
+  resolution: "mysql2@npm:3.26.1"
   dependencies:
     aws-ssl-profiles: "npm:^1.1.2"
-    denque: "npm:^2.1.0"
     generate-function: "npm:^2.3.1"
-    iconv-lite: "npm:^0.7.2"
+    iconv-lite: "npm:^0.7.3"
     long: "npm:^5.3.2"
-    lru.min: "npm:^1.1.4"
-    named-placeholders: "npm:^1.1.6"
-    sql-escaper: "npm:^1.5.1"
+    lru.min: "npm:^1.1.5"
+    sql-escaper: "npm:^1.10.0"
   peerDependencies:
     "@types/node": ">= 8"
-  checksum: 10c0/67bd75281b6be93a8a8ce6b95640f3596e8bc3de985e56dc5c861a0090dc959cd8b97ee5b3242b1dd4b495a0ddb13683eecc4d0369aaf39058b367937919f9cd
-  languageName: node
-  linkType: hard
-
-"named-placeholders@npm:^1.1.6":
-  version: 1.1.6
-  resolution: "named-placeholders@npm:1.1.6"
-  dependencies:
-    lru.min: "npm:^1.1.0"
-  checksum: 10c0/65b7ffaf932a371602e4153808601e8f377d7fc85fa15b491ee821418e52ab4950155b840803a6eaf3d5b94d6e8aedc1bee723475541cb4713feb3544dca9336
+  checksum: 10c0/a987e40c7310c050b878eb06e32af8c1f1cd047e06d53a312bbb266b12496d6c726c529116f2ab004804a9b8b9ea8e625672fe1ea9764aa5a33f11348e68d393
   languageName: node
   linkType: hard
 
@@ -5765,8 +5747,8 @@ __metadata:
     eslint: "npm:9.39.4"
     eslint-config-next: "npm:15.5.29"
     knex: "npm:2.4.0"
-    luxon: "npm:3.2.0"
-    mysql2: "npm:3.23.1"
+    luxon: "npm:3.7.2"
+    mysql2: "npm:3.26.1"
     next: "npm:15.5.29"
     react: "npm:19.1.2"
     react-dom: "npm:19.1.2"
@@ -6367,7 +6349,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sql-escaper@npm:^1.5.1":
+"sql-escaper@npm:^1.10.0":
   version: 1.10.3
   resolution: "sql-escaper@npm:1.10.3"
   checksum: 10c0/e194eddb03abc13b45f910b4d37619214a6fbf5abedd14b2304d3a4e616e893349fc40b37ab146f097f2fd577ec8da32d2a0a953632dae40026fd470526b6d67
